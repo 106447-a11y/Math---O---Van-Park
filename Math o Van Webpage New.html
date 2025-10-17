@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collatz Conjecture | Math-O-Van Park</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: url('park.jpg') center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+    header h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #f57f17;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .image-grid img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .image-grid img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #f9a825;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Collatz Conjecture</h1>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>
+      The <b>Collatz Conjecture</b> demonstrates how logical thinking and pattern recognition help us explore number sequences.
+      A conjecture is a statement believed to be true based on patterns but not yet proven. Visitors at <b>Math-O-Van Park</b> can test sequences and create their own conjectures.
+    </p>
+  </section>
+
+  <section>
+    <h2>Rules of Collatz Conjecture</h2>
+    <ul>
+      <li> Take any positive integer.</li>
+      <li> If the number is <b>even</b>, divide it by 2.</li>
+      <li> If the number is <b>odd</b>, multiply it by 3 and add 1.</li>
+      <li> Repeat the process with the new number.</li>
+      <li> Continue until reaching 1. Observe the pattern!</li>
+      <li>Try different numbers and see how sequences vary before reaching 1.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Gallery & Patterns</h2>
+    <div class="image-grid">
+      <img src="pattern_example.jpg" alt="Pattern Example">
+      <img src="Lothar Collatz.jpg" alt="Collatz Conjecture Inventor">
+      <img src="Collatz Tree.jpg" alt="Collatz Tree">
+    </div>
+  </section>
+
+  <section>
+    <h2>Real-Life Connection</h2>
+    <p>
+      Conjectures appear in real life: predicting trends, designing algorithms, and exploring patterns. 
+      Math begins with curiosity and asking: <i>"Could this always be true?"</i> Explore, create, and test your own sequences at <b>Math-O-Van Park</b>.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Math-O-Van Park | Discover • Create • Prove • Explore
+  </footer>
+
+</body>
+</html>
